@@ -1,4 +1,0 @@
-[profile.default]
-solc = "0.8.20"
-auto_detect_solc = false
-evm_version = "paris"
